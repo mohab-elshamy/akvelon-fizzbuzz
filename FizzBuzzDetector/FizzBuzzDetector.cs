@@ -3,6 +3,7 @@ using System.Text;
 namespace FizzBuzzDetector;
 
 public class FizzBuzzDetector {
+    // Replaces words based on their position and counts the replacements.
   public FizzBuzzResult getOverlappings(string input) {
     const int minInputLength = 7;
     const int maxInputLength = 100;
